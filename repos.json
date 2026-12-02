@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-01T14:00:26.546976Z",
+  "generated_at": "2026-12-02T14:50:58.968842Z",
   "pinned": [],
   "repos": [
+    {
+      "name": "agent-infra-share",
+      "description": "Agent 基建共创小组分享：自进化手写电子化 / 个人记忆整理协议 / B站视频转文字",
+      "language": "Python",
+      "stargazers_count": 0,
+      "html_url": "https://github.com/cyk1231/agent-infra-share",
+      "updated_at": "2026-12-02T14:16:05Z",
+      "fork": false,
+      "archived": false,
+      "topics": [],
+      "homepage": null
+    },
     {
       "name": "cyk1231.github.io",
       "description": "My personal card-style blog",
